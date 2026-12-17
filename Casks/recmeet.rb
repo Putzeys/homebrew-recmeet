@@ -1,6 +1,6 @@
 cask "recmeet" do
-  version "0.6.0"
-  sha256 "a180f33e6961a2eea9ef38e0419d65c52c7d99790e4ee4d1d483a49a0b4f6515"
+  version "0.6.1"
+  sha256 "6dd2eb0ee7f8cec2fa599f54c52ef3ab6769a702e0f2f1ea2351b13480803728"
 
   url "https://github.com/Putzeys/Recmeet/releases/download/v#{version}/recmeet-macos.dmg"
   name "recmeet"
